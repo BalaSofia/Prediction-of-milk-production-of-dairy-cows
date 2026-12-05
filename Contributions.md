@@ -16,7 +16,6 @@
 4. **Ridge Regression Combined with KNeighborsRegressor – 5 hours**
    - Combining Ridge Regression with KNeighborsRegressor.
    - Evaluating the combined model on the test dataset using MAE,  RMSE and R2.
-   - File: Ridge_ft_KNN.ipynb
-   - 
+   - File: 'Ridge_ft_KNN.ipynb'
 5. **Poster**
    - Participation in poster preparation and development.
