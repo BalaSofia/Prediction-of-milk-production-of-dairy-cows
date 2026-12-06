@@ -46,12 +46,12 @@ So far, we tested a simple baseline (predicting the median yield for all cows) a
 ### Contents of the repository
 
 * **Ridge Regression**
-  code and explanation: RidgeRegression.ipynb, RidgeRegressionCodeExplanatory.md
+* code and explanation: RidgeRegression.ipynb, RidgeRegressionCodeExplanatory.md
 * **Ridge Regression with KNN residual correction**:
-  code and explanation: Ridge_ft_KNN.ipynb, Ridge_ft_Knn_CodeExplanatory.md
+* code and explanation: Ridge_ft_KNN.ipynb, Ridge_ft_Knn_CodeExplanatory.md
 * **Random Forest**
-  code: predictingMilk.ipynb
-The files can be run independently of each other.
+* code: predictingMilk.ipynb
+* The files can be run independently of each other.
 
 
 
