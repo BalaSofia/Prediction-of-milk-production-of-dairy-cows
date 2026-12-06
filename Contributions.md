@@ -18,8 +18,8 @@
    - Evaluating the combined model on the test dataset using MAE,  RMSE and R2.
    - File: 'Ridge_ft_KNN.ipynb'
 5. **Code Explanation - 5 hours**
-   - File RidgeRegressionCodeExplanatory.md 
-   - File Ridge_ft_Knn_CodeExplanatory.md
+   - File 'RidgeRegressionCodeExplanatory.md' 
+   - File 'Ridge_ft_Knn_CodeExplanatory.md'
 7. **Poster - 2 hours** 
    - Participation in poster preparation and development.
 # Sofia Bala – Project Contributions
