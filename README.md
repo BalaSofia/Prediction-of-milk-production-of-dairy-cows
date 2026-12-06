@@ -42,6 +42,18 @@ So far, we tested a simple baseline (predicting the median yield for all cows) a
 * Check feature importance to find out which factors affect a cow's milk yield the most.
 * Create clear charts and summarise our findings for the final project poster by 7 December at 12:00.
 
+---
+### Contents of the repository
+
+* **Ridge Regression**
+  code and explanation: RidgeRegression.ipynb, RidgeRegressionCodeExplanatory.md
+* **Ridge Regression with KNN residual correction**:
+  code and explanation: Ridge_ft_KNN.ipynb, Ridge_ft_Knn_CodeExplanatory.md
+* **Random Forest**
+  code: predictingMilk.ipynb
+The files can be run independently of each other.
+
+
 
 
 
