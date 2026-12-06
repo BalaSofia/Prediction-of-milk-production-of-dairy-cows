@@ -13,14 +13,14 @@
    - Analyzing how the regression coefficients affect the model's predictions.
    - File: 'RidgeRegression.ipynb'
 
-4. **Ridge Regression Combined with KNeighborsRegressor – 5 hours**
+4. **Ridge Regression Combined with KNeighborsRegressor – 4 hours**
    - Combining Ridge Regression with KNeighborsRegressor.
    - Evaluating the combined model on the test dataset using MAE,  RMSE and R2.
    - File: 'Ridge_ft_KNN.ipynb'
 5. **Code Explanation - 5 hours**
    - File RidgeRegressionCodeExplanatory.md 
    - File Ridge_ft_Knn_CodeExplanatory.md
-7. **Poster**
+7. **Poster - 2 hours** 
    - Participation in poster preparation and development.
 # Sofia Bala – Project Contributions
 
