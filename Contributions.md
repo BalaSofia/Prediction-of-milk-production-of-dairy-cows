@@ -42,6 +42,6 @@
    - Interpreting and summarising the analytical results.
    - Creating graphs and tables to present the findings.
    - Writing the methodology, results, and conclusion for Goal 1 and Goal 2.
-4. **Poster - 2 hours**
+4. **Poster - 4 hours**
    - Participation in poster preparation and development. 
   
