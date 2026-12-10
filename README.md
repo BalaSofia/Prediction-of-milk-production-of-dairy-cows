@@ -51,7 +51,7 @@ code and explanation: RidgeRegression.ipynb, RidgeRegressionCodeExplanatory.md
 code and explanation: Ridge_ft_KNN.ipynb, Ridge_ft_Knn_CodeExplanatory.md  
 * **Random Forest**  
 code: predictingMilk.ipynb  
-The files can be run independently of each other.
+
 
 
 
